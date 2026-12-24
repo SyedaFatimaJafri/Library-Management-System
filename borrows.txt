@@ -1,0 +1,5 @@
+101, Syeda, Computer Science
+102, Rukhsar Fatima, Software Engineering
+103, Ali, Data Science
+104, Sana, Information Technology
+105, Haider, Information Technology
