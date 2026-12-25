@@ -1,1 +1,2 @@
 Late Return Fine charge : Rs. 10 PKR per day
+Maximum fine will be calculated according to the number of late days.
